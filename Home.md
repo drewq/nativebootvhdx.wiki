@@ -54,10 +54,10 @@ From output of that command
 Copy the UUID including the brackets > {}
 
 Change the device path of the new boot entry to the vhdx
-> bcedit /set {UUID from clipboard} device vhd="FullPathToVHDXFromStep3"
+> bcedit /set {UUID from clipboard} device vhd="FullPathToVHDXFromStep3.vhdx"
 
 Change the osdevice path of the new boot entry to the vhdx
-> bcedit /set {UUID from clipboard} osdevice vhd="FullPathToVHDXFromStep3"
+> bcedit /set {UUID from clipboard} osdevice vhd="FullPathToVHDXFromStep3.vhdx"
 
 
 ### PS: 
@@ -65,9 +65,9 @@ Change the osdevice path of the new boot entry to the vhdx
 
 Copy the UUID including the brackets > {}
 
-> Invoke-Expression 'bcdedit.exe /set "{UUID from clipboard}" device vhd="FullPathToVHDXFromStep3"'
+> Invoke-Expression 'bcdedit.exe /set "{UUID from clipboard}" device vhd="FullPathToVHDXFromStep3.vhdx"'
 
-> Invoke-Expression 'bcdedit.exe /set "{UUID from clipboard}" osdevice vhd="FullPathToVHDXFromStep3"'
+> Invoke-Expression 'bcdedit.exe /set "{UUID from clipboard}" osdevice vhd="FullPathToVHDXFromStep3.vhdx"'
 
 
 
