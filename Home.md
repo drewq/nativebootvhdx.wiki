@@ -85,7 +85,7 @@ Change the **osdevice** path of the new boot entry to the vhdx
 
 # Step 5 - Reboot and Setup Drivers
 
-Since the machine has been **sysprepped** in **Step 2** it will need to go through mini setup to prepare windows
+Since the machine has been **sysprepped** in **Step 2** it will need to go through mini setup to prepare windows unless an answerfile was provided. 
 
 Windows will **reboot** a couple of times and will go through the **user** and **region** setup question again
 
