@@ -69,6 +69,7 @@ Copy the UUID including the brackets > {}
 
 > Invoke-Expression 'bcdedit.exe /set "{UUID from clipboard}" osdevice vhd="FullPathToVHDXFromStep3.vhdx"'
 
+# Step 5 - Reboot and Setup Drivers
 
 
 
