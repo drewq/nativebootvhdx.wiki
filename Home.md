@@ -53,7 +53,7 @@ Launch either **command prompt as admin** or **powershell as admin**
 Copy our current boot entry
 > bcdedit /copy {current} /d "My Dualboot Description"
 
-Copy the UUID including the brackets {...} from the output of the previous command
+Copy the UUID including the brackets {...} from the **output** of the previous command
 
 Change the device path of the new boot entry to the vhdx
 > bcedit /set {UUID from clipboard} device vhd="FullPathToVHDXFromStep3.vhdx"
