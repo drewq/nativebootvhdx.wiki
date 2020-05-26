@@ -4,6 +4,8 @@ Welcome to the nativebootvhdx wiki!
 
 There are several ways to create a native boot vhdx for windows. This document covers the process that lessens the chance of accidental data loss.
 
+Microsoft Docs: https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/deploy-windows-on-a-vhd--native-boot 
+
 # Step 1 - Create Virtual Machine
 
 Launch **Hyper-v**
@@ -22,6 +24,10 @@ Create a virtual hard disk, specify desired:
 * Virtual hard disk name _[.vhdx format is required]_
 * Location
 * Size
+
+Select to install an operating system from a bootable image file
+
+# Step 2 - Prepare Virtual Machine for Native boot
 
 
 
