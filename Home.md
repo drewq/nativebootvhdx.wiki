@@ -80,7 +80,7 @@ Since the machine has been **sysprepped** in **Step 2** it will need to go throu
 
 Windows will **reboot** a couple of times and will go through the **user** and **region** setup question again
 
-Once booted to Windows verify that you have internet connection and **install** any necessary **drivers**
+Once logged in, verify that you have internet connection and **install** any necessary **drivers**
 
 
 
