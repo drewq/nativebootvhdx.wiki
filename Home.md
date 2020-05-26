@@ -35,6 +35,8 @@ Select **install an operating system from a bootable image file**
 
 Perform a OS **install** as you would a regular virtual machine
 
+## Windows OS
+
 Launch either **command prompt as admin** or **powershell as admin**
 > \windows\system32\sysprep\sysprep.exe /generalize /oobe /shutdown
 
