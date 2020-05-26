@@ -48,15 +48,21 @@ Launch either **command prompt as admin** or **powershell as admin**
 
 ### CMD: 
 > bcdedit /copy {current} /d "My Dualboot Description"
+
 Copy the UUID including the brackets > {}
+
 > bcedit /set {UUID from clipboard} device vhd="FullPathToVHDXFromStep3"
+
 > bcedit /set {UUID from clipboard} osdevice vhd="FullPathToVHDXFromStep3"
 
 
 ### PS: 
 > invoke-expression 'bcdedit.exe /copy "{current}" /d "My Dualboot Description"'
+
 Copy the UUID including the brackets > {}
+
 > Invoke-Expression 'bcdedit.exe /set "{UUID from clipboard}" device vhd="FullPathToVHDXFromStep3"'
+
 > Invoke-Expression 'bcdedit.exe /set "{UUID from clipboard}" osdevice vhd="FullPathToVHDXFromStep3"'
 
 
