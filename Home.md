@@ -44,6 +44,12 @@ _(optional) backup the vhdx if you have the time and storage space available_
 
 
 # Step 4 - Create boot entries in BCD
+## Launch either command prompt **as admin** or powershell **as admin**
+
+
+CMD: 
+
+PS: 
 
 
 
