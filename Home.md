@@ -27,7 +27,13 @@ Create a virtual hard disk, specify desired:
 
 Select to install an operating system from a bootable image file
 
-# Step 2 - Prepare Virtual Machine for Native boot
+# Step 2 - Install Virtual Machine Operating System
+
+Start the virtual machine, press any key to boot from CD or DVD
+
+# Step 3 - Prepare Virtual Machine for Native boot
+
+## Delete all checkpoints for the virtual machine
 
 
 
