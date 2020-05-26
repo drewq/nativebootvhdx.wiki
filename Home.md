@@ -37,7 +37,7 @@ Perform a OS **install** as you would a regular virtual machine
 
 ## Windows OS
 
-_(optional)_ Create an answerfile called **unattend.xml** and place it in **\Windows\Panther\Unattend\**
+_(optional)_ Create an answerfile called **unattend.xml** and place it in \Windows\Panther\Unattend\
 
 Launch either **command prompt as admin** or **powershell as admin**
 > \windows\system32\sysprep\sysprep.exe /generalize /oobe /shutdown
