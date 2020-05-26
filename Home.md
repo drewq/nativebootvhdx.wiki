@@ -40,7 +40,7 @@ Launch either **command prompt as admin** or **powershell as admin**
 
 Delete all checkpoints for the virtual machine
 
-After checkpoints merge, make a note of the vhdx in **Action** > **Settings** > **SCSI Controller** > **Hard Drive**
+After checkpoints merge, copy the **virtual hard disk path** in **Action** > **Settings** > **SCSI Controller** > **Hard Drive**
 
 _[ensure its .vhdx and not a checkpoint .avhdx]_
 _(optional) backup the vhdx if you have the time and storage space available_
