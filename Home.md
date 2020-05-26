@@ -63,7 +63,7 @@ Change the **osdevice** path of the new boot entry to the vhdx
 
 
 ### PS:
-Copy our current boot entry 
+Copy the **current** boot entry 
 > invoke-expression 'bcdedit.exe /copy "{current}" /d "My Dualboot Description"'
 
 Copy the UUID including the brackets {...} from the **output** of the previous command
