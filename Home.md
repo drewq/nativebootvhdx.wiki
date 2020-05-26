@@ -19,7 +19,7 @@ Specify the desired **memory** for your hardware and needs
 _(optional)_ Select your network adapter settings
 
 Create a virtual hard disk, specify desired:
-* Virtual hard disk name _vhdx format is required_
+* Virtual hard disk name _[.vhdx format is required]_
 * Location
 * Size
 
