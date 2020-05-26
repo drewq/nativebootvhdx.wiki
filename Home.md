@@ -44,13 +44,20 @@ _(optional) backup the vhdx if you have the time and storage space available_
 
 
 # Step 4 - Create boot entries in BCD
-## Launch either command prompt **as admin** or powershell **as admin**
+Launch either **command prompt as admin** or **powershell as admin**
+
+### CMD: 
+> bcdedit /copy {current} /d "My Dualboot Description"
+Copy the UUID including the brackets > {}
+> bcedit /set {UUID from clipboard} device vhd="FullPathToVHDXFromStep3"
+> bcedit /set {UUID from clipboard} osdevice vhd="FullPathToVHDXFromStep3"
 
 
-CMD: 
-
-PS: 
-
+### PS: 
+> invoke-expression 'bcdedit.exe /copy "{current}" /d "My Dualboot Description"'
+Copy the UUID including the brackets > {}
+> Invoke-Expression 'bcdedit.exe /set "{UUID from clipboard}" device vhd="FullPathToVHDXFromStep3"'
+> Invoke-Expression 'bcdedit.exe /set "{UUID from clipboard}" osdevice vhd="FullPathToVHDXFromStep3"'
 
 
 
