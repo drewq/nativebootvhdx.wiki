@@ -5,3 +5,23 @@ Welcome to the nativebootvhdx wiki!
 There are several ways to create a native boot vhdx for windows. This document covers the process that lessens the chance of accidental data loss by new users.
 
 # Step 1 - Create Virtual Machine
+
+Launch** Hyper-v**
+
+**Action** > **New** > **Virtual Machine**
+
+Click **Next**, Enter a **name** for your new virtual machine
+
+Select **Generation 2**
+
+Specify the desired memory for your hardware and needs
+
+_(optional)_ Select your network adapter settings
+
+Create a virtual hard disk 
+
+
+
+
+
+
