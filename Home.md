@@ -27,7 +27,7 @@ Create a **virtual hard disk**, specify desired:
 * Location
 * Size
 
-Select to install an operating system from a bootable image file
+Select **install an operating system from a bootable image file**
 
 # Step 2 - Install Virtual Machine Operating System
 
