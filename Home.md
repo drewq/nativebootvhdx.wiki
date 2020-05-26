@@ -38,6 +38,8 @@ Perform a OS **install** as you would a regular virtual machine
 Launch either **command prompt as admin** or **powershell as admin**
 > \windows\system32\sysprep\sysprep.exe /generalize /oobe /shutdown
 
+The VM will **shutdown automatically** if there is no error during sysprep
+
 # Step 3 - Prepare Virtual Machine for Native boot
 
 Delete all **checkpoints** for the virtual machine
