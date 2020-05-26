@@ -38,7 +38,7 @@ Launch either **command prompt as admin** or **powershell as admin**
 
 # Step 3 - Prepare Virtual Machine for Native boot
 
-Delete all checkpoints for the virtual machine
+Delete all **checkpoints** for the virtual machine
 
 After checkpoints merge, copy the **virtual hard disk path** in **Action** > **Settings** > **SCSI Controller** > **Hard Drive**
 
