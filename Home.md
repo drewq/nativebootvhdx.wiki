@@ -37,7 +37,7 @@ Perform a OS **install** as you would a regular virtual machine
 
 ## Windows OS
 
-_(optional) Create an answerfile called **unattend.xml** and place it in \Windows\Panther\Unattend\_
+_(optional)_ Create an answerfile called **unattend.xml** and place it in \Windows\Panther\Unattend\
 
 Launch either **command prompt as admin** or **powershell as admin**
 > \windows\system32\sysprep\sysprep.exe /generalize /oobe /shutdown
@@ -52,7 +52,7 @@ After checkpoints merge, copy the **virtual hard disk path** in **Action** > **S
 
 _[ensure its .vhdx and not a checkpoint .avhdx]_
 
-_(optional) backup the vhdx if you have the time and storage space available_
+_(optional)_ backup the vhdx if you have the time and storage space available
 
 
 # Step 4 - Create boot entries in BCD
