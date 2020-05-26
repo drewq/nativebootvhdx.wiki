@@ -47,12 +47,16 @@ _(optional) backup the vhdx if you have the time and storage space available_
 Launch either **command prompt as admin** or **powershell as admin**
 
 ### CMD: 
+Copy our current boot entry
 > bcdedit /copy {current} /d "My Dualboot Description"
 
+From output of that command
 Copy the UUID including the brackets > {}
 
+Change the device path of the new boot entry to the vhdx
 > bcedit /set {UUID from clipboard} device vhd="FullPathToVHDXFromStep3"
 
+Change the osdevice path of the new boot entry to the vhdx
 > bcedit /set {UUID from clipboard} osdevice vhd="FullPathToVHDXFromStep3"
 
 
