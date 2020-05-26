@@ -6,7 +6,7 @@ There are several ways to create a native boot vhdx for windows. This document c
 
 Microsoft Docs: https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/deploy-windows-on-a-vhd--native-boot 
 
-**This doc assumes that you have access to install Windows or Linux ISO**
+**This doc assumes that you have access to Windows or Linux ISO**
 
 # Step 1 - Create Virtual Machine
 
