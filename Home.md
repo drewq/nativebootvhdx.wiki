@@ -55,10 +55,10 @@ Copy our current boot entry
 
 Copy the UUID including the brackets {...} from the **output** of the previous command
 
-Change the device path of the new boot entry to the vhdx
+Change the **device** path of the new boot entry to the vhdx
 > bcedit /set {UUID from clipboard} device vhd="FullPathToVHDXFromStep3.vhdx"
 
-Change the osdevice path of the new boot entry to the vhdx
+Change the **osdevice** path of the new boot entry to the vhdx
 > bcedit /set {UUID from clipboard} osdevice vhd="FullPathToVHDXFromStep3.vhdx"
 
 
@@ -66,12 +66,12 @@ Change the osdevice path of the new boot entry to the vhdx
 Copy our current boot entry 
 > invoke-expression 'bcdedit.exe /copy "{current}" /d "My Dualboot Description"'
 
-Copy the UUID including the brackets {...} from the output of the previous command
+Copy the UUID including the brackets {...} from the **output** of the previous command
 
-Change the device path of the new boot entry to the vhdx
+Change the **device** path of the new boot entry to the vhdx
 > Invoke-Expression 'bcdedit.exe /set "{UUID from clipboard}" device vhd="FullPathToVHDXFromStep3.vhdx"'
 
-Change the osdevice path of the new boot entry to the vhdx
+Change the **osdevice** path of the new boot entry to the vhdx
 > Invoke-Expression 'bcdedit.exe /set "{UUID from clipboard}" osdevice vhd="FullPathToVHDXFromStep3.vhdx"'
 
 # Step 5 - Reboot and Setup Drivers
