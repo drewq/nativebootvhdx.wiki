@@ -40,7 +40,10 @@ Delete all checkpoints for the virtual machine
 After checkpoints merge, make a note of the vhdx in **Action** > **Settings** > **SCSI Controller** > **Hard Drive**
 
 _[ensure its .vhdx and not a checkpoint .avhdx]_
+_(optional) backup the vhdx if you have the time and storage space available_
 
+
+# Step 4 - Create boot entries in BCD
 
 
 
