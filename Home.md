@@ -32,6 +32,7 @@ Select to install an operating system from a bootable image file
 **Start** the virtual machine, press any key to boot from CD or DVD
 
 Perform a OS **install** as you would a regular virtual machine
+
 Launch either **command prompt as admin** or **powershell as admin**
 > \windows\system32\sysprep\sysprep.exe /generalize /oobe /shutdown
 
