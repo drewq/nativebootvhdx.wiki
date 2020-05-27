@@ -4,7 +4,7 @@ Welcome to the nativebootvhdx wiki!
 
 There are several ways to create a native boot vhdx for windows. This document covers the process that lessens the chance of accidental data loss.
 
-Microsoft Docs: https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/deploy-windows-on-a-vhd--native-boot 
+Microsoft Reference Docs: https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/deploy-windows-on-a-vhd--native-boot 
 
 **This doc assumes that you have access to Windows or Linux ISO**
 
